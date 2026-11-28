@@ -27,10 +27,19 @@ header {
     background-color: var(--primary-color);
     color: var(--accent2-color);
     padding: 15px;
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
 }
 
 header img {
     width: 100px;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 nav, p, section, article {
@@ -38,9 +47,11 @@ nav, p, section, article {
     padding: 8px;
 }
 
-nav a {
+header nav a {
     color: white;
     padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 h1, h2 {
@@ -76,6 +87,7 @@ h1, h2 {
     right: 20px;
     background-color: var(--secondary-color);
     padding: 15px;
+    color: #000000;
 }
 
 .hero article img {
@@ -85,10 +97,24 @@ h1, h2 {
 }
 
 footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     text-align: center;
     background-color: var(--primary-color);
     color: white;
     padding: 15px;
+}
+
+footer p {
+    flex: 1;
+}
+
+.socialmedia {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
 }
 
 .socialmedia a {
@@ -97,4 +123,47 @@ footer {
 
 .socialmedia img {
     width: 30px;
+}
+
+.history {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.history h2 {
+    grid-column: 1 / 4;
+    text-align: center;
+}
+
+.history img {
+    width: 100%;
+    height: auto;
+}
+
+.adventures {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.adventures h2 {
+    grid-column: 1 / 6;
+    text-align: center;
+}
+
+.adventures figure {
+    text-align: center;
+}
+
+.adventures img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.adventures figcaption {
+    font-size: 14px;
+    margin-top: 8px;
 }
